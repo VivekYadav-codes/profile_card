@@ -2,7 +2,7 @@
 
 A simple, responsive profile card with a **Light** and **Dark** theme toggle built using HTML, CSS, and JavaScript.
 
-**Live Link:** 
+**Live Link:** https://vivekyadav-codes.github.io/profile_card/
 ## Features
 
 - Dark mode (default) and Light mode toggle
